@@ -1,0 +1,33 @@
+name: Design
+
+on:
+  push:
+  workflow_dispatch:
+
+# The README tells students this check counts placeholders, so the check has
+# to exist. It never fails the job: a student pushing a draft should not see a
+# red X. The instructor grades DESIGN.md against the rubric.
+jobs:
+  placeholders:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Count what has been written
+        run: |
+          placeholders=$(grep -oi "\[your [^]]*\]" DESIGN.md | wc -l | tr -d ' ')
+          words=$(wc -w < DESIGN.md | tr -d ' ')
+          {
+            echo "### Design document"
+            echo ""
+            echo "| | |"
+            echo "| --- | --- |"
+            echo "| Words written | $words |"
+            echo "| Placeholders still untouched | $placeholders |"
+            echo ""
+            if [ "$placeholders" -gt 0 ]; then
+              echo "Some sections of \`DESIGN.md\` still hold a placeholder such as \`[Your answer here]\`."
+            else
+              echo "Every placeholder has been replaced. Your instructor reads your design on your pull request."
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
