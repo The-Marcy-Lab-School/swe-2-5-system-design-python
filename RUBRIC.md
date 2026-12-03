@@ -1,6 +1,6 @@
 # Rubric: System Design
 
-Your instructor grades `DESIGN.md` by reading it against this rubric. Read the rubric before you start, and again before you submit, so that you can check your own work the way your instructor will.
+Your instructor grades `docs/DESIGN.md` by reading it against this rubric. Read the rubric before you start, and again before you submit, so that you can check your own work the way your instructor will.
 
 ## Points
 
@@ -99,4 +99,4 @@ Writing quality is scored once for the whole file, from 0 to 3 points, by counti
 | **1 - Developing** | Both kinds of mistake appear.             |
 | **0 - Incomplete** | The file cannot be understood as written. |
 
-Before you submit, view `DESIGN.md` on github.com to check that your diagram draws, then read the file once for typos and once to check that every section agrees with your diagram.
+Before you submit, view `docs/DESIGN.md` on github.com to check that your diagram draws, then read the file once for typos and once to check that every section agrees with your diagram.

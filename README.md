@@ -40,9 +40,9 @@ Push before it is finished. Your instructor grades this against [`RUBRIC.md`](RU
 
 Skim this section before you read the lessons, so you know what to look for in them.
 
-This assignment is all design, and you write no code. You submit one file, `DESIGN.md`, which has the same sections as the design document your project asks for, so this assignment is practice for that document.
+This assignment is all design, and you write no code. You submit one file, [`docs/DESIGN.md`](docs/DESIGN.md), which has the same sections as the design document your project asks for, so this assignment is practice for that document.
 
-[`EXAMPLE-DESIGN.md`](EXAMPLE-DESIGN.md) is a finished design document for the Pet Adoption Center, the system designed in the lessons. Read it before you start your own, so you know what each section should hold.
+[`docs/EXAMPLE-DESIGN.md`](docs/EXAMPLE-DESIGN.md) is a finished design document for the Pet Adoption Center, the system designed in the lessons. Read it before you start your own, so you know what each section should hold.
 
 <details>
 <summary><strong>Ideas to look for</strong> — the ideas behind the questions, if you want them up front</summary>
@@ -125,7 +125,7 @@ The Kingsbridge Repair Café is a free repair event held every Saturday at a com
 
 > "When a neighbor arrives, someone at the front desk takes their name and a phone number we can text, and writes up a ticket for each thing they brought: what it is, what's wrong with it, and whether it's electrical, clothing, or furniture. One person can check in at most three items in a day (otherwise the line gets backed up). Tickets are tracked in a list of jobs to be picked up until a fixer takes one. Each fixer has a list of skills, and only a fixer who does electrical work can take an electrical item — that's a safety rule, not a preference. A fixer works on one item at a time. When they finish, they write a note about what they did, mark the item either fixed or not fixable, and record how many minutes it took, and then we text the owner. If an owner has to leave before their item comes back from the fixer, they can withdraw it, but only while it's still waiting. At the end of the day I need to see which tickets are still waiting, and I post a sign showing how many items we fixed and how much volunteer time that took, written like '6 h 45 min'."
 
-Design this system in `DESIGN.md`, which has five sections:
+Design this system in [`docs/DESIGN.md`](docs/DESIGN.md), which has five sections:
 
 1. **Class diagram** — every class, every attribute with its type, every method with its return type, every attribute and method marked `+` or `-`, and every relationship labeled.
 2. **What each class owns** — for each class, the data it owns, what it can do, and one sentence for every `-` saying what would go wrong if any code could reach it directly.

@@ -1,6 +1,6 @@
 # Design: Kingsbridge Repair Café
 
-The organizer's description is in the README, and [`EXAMPLE-DESIGN.md`](EXAMPLE-DESIGN.md) shows a finished design document for a different system. Fill in all five sections below. Write it so that another developer could build the café's system from this document without asking you a single question.
+The organizer's description is in the [README](../README.md), and [`EXAMPLE-DESIGN.md`](EXAMPLE-DESIGN.md) shows a finished design document for a different system. Fill in all five sections below. Write it so that another developer could build the café's system from this document without asking you a single question.
 
 ## 1. Class diagram
 
