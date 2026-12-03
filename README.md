@@ -145,7 +145,7 @@ git commit -m "your message"
 git push
 ```
 
-Pushing tells GitHub to check how many sections of `DESIGN.md` still hold their placeholder text, which you can see in the **Actions** tab. Your instructor reads what you wrote and replies on your pull request, so open a pull request to your instructor for feedback.
+Your instructor reads what you wrote and replies on your pull request, so open a pull request to your instructor for feedback.
 
 ## Good luck!
 
