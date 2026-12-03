@@ -34,7 +34,7 @@ git checkout -b draft
 
 Draw your diagrams in [Mermaid Live](https://mermaid.live). When a diagram is done, copy its text into the markdown file as a code block marked `mermaid`. GitHub draws the diagram from that text when you view the file on github.com.
 
-Push before it is finished. Your instructor grades this against the rubric, so treat submitting as a checkpoint rather than a finish line and come back to improve it.
+Push before it is finished. Your instructor grades this against [`RUBRIC.md`](RUBRIC.md), so treat submitting as a checkpoint rather than a finish line and come back to improve it.
 
 ## Before You Start
 
@@ -132,6 +132,8 @@ Design this system in `DESIGN.md`, which has five sections:
 3. **Relationships** — one line per relationship: which class refers to which, whether the reference is one-way or bidirectional, and the question that direction answers in one step.
 4. **Design strategies** — the class that is your coordinator, your status-driven class, and your intermediary; the status-by-method table; and which object creates each connection.
 5. **One design decision you struggled with** — the options you saw, and how you settled it.
+
+Each section is worth 3 points, and writing quality across the whole file is worth 3 more. [`RUBRIC.md`](RUBRIC.md) lists what each section is checked for.
 
 Every rule in the organizer's description needs a class that enforces it. Before you submit, read the description one sentence at a time and point to the class and method that keeps each rule.
 
